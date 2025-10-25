@@ -85,8 +85,8 @@ node-sequelize-user-role/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/<your-username>/node-sequelize-user-role.git
-cd node-sequelize-user-role
+git clone https://github.com/satishthodeti/user-role-sequelize-master.git
+cd user-role-sequelize-master
 ```
 
 2. Install dependencies:
